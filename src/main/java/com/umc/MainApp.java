@@ -5,7 +5,6 @@ import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
-import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.GridPane;
@@ -52,12 +51,11 @@ public class MainApp extends Application {
                 btn.setStyle("-fx-font-size: 18px;");
 
                 if (label.equals("=")) {
-                    btn.setStyle(
-                        "-fx-font-size: 18px; -fx-background-color: #0066cc; -fx-text-fill: white;"
-                    );
-                    GridPane.setColumnSpan(btn, 2);
-                    GridPane.setRowSpan(btn, 2);
-                } else if (label.equals("C")) {
+    btn.setStyle(
+        "-fx-font-size: 18px; -fx-background-color: #0066cc; -fx-text-fill: white;"
+    );
+}
+                else if (label.equals("C")) {
                     btn.setStyle(
                         "-fx-font-size: 18px; -fx-background-color: #e74c3c; -fx-text-fill: white;"
                     );
